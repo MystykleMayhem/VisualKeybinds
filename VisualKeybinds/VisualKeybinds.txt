@@ -1,0 +1,11 @@
+## Title: VisualKeybinds
+## Author: User
+## Version: 1.0.0
+## APIVersion: 101051 101052
+## OptionalDependsOn: PerfectPixel
+## SavedVariables: VisualKeybindsSavedVars
+## Description: Passive informational overlay showing assigned keyboard and mouse bindings by mode.
+
+Layouts.lua
+VisualKeybinds.xml
+VisualKeybinds.lua
