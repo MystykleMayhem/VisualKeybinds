@@ -15,3 +15,10 @@
 - Standard keyboard keys use `KEY_*` globals (e.g., `KEY_A` through `KEY_Z`, `KEY_0` through `KEY_9`, `KEY_LSHIFT`, `KEY_RSHIFT`, `KEY_CTRL`, `KEY_ALT`, `KEY_SPACEBAR`, `KEY_ENTER`, `KEY_ESCAPE`, `KEY_TAB`, `KEY_BACKSPACE`, `KEY_CAPSLOCK`, `KEY_OEM_1` through `KEY_OEM_7`, `KEY_OEM_PLUS`, `KEY_OEM_MINUS`, `KEY_OEM_COMMA`, `KEY_OEM_PERIOD`).
 - Mouse inputs use `KEY_MOUSE_LEFT`, `KEY_MOUSE_RIGHT`, `KEY_MOUSE_MIDDLE`, `KEY_MOUSE_4`, `KEY_MOUSE_5`, `KEY_MOUSE_WHEEL_UP`, and `KEY_MOUSE_WHEEL_DOWN`.
 - Always verify `keyCode ~= KEY_INVALID` (or `keyCode > 0`) before storing a binding from `GetActionBindingInfo`.
+
+## Versioning & Changelog
+- **Version Format:** `release_number.code_alteration.text_alteration` (kept in sync with `## Version` and `## AddOnVersion` in `VisualKeybinds/VisualKeybinds.txt`).
+  - `release_number`: Controlled manually by the user — only increment when explicitly instructed.
+  - `code_alteration`: Increment whenever any `.lua` file is altered.
+  - `text_alteration`: Increment whenever `VisualKeybinds/VisualKeybinds.txt` is altered.
+- **Changelog:** Maintain a bulleted changelog grouped by version in `VisualKeybinds/Changelog.txt`. Editing `Changelog.txt` does **not** increment the version.
